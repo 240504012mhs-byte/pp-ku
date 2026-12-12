@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asaa! — Siti Tuhfatul Asfia | Profile Zine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Fredoka"', 'sans-serif'],
+                        script: ['"Caveat"', 'cursive'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        zineSlate: '#8FA3B8',
+                        paperBg: '#F4F5F7',
+                        paperLine: '#CBD5E1',
+                        inkDark: '#1E293B',
+                        stickerBlue: '#A5C8E1',
+                        stickerMint: '#A8DEC4',
+                        stickerCream: '#F7F1D5',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #6E8296;
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(255, 255, 255, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(165, 200, 225, 0.25) 0%, transparent 45%);
+            color: #1E293B;
+        }
+
+        .notebook-sheet {
+            background-color: #F6F7F9;
+            background-image: repeating-linear-gradient(
+                to bottom,
+                transparent 0px,
+                transparent 31px,
+                rgba(148, 163, 184, 0.26) 31px,
+                rgba(148, 163, 184, 0.26) 32px
+            );
+            position: relative;
+        }
+
+        .spiral-edge {
+            background-image: radial-gradient(circle at 14px 16px, #6E8296 5px, transparent 5.5px);
+            background-size: 28px 28px;
+            background-repeat: repeat-y;
+        }
+
+        .marker-title {
+            -webkit-text-stroke: 2px #1E293B;
+            paint-order: stroke fill;
+            text-shadow: 4px 4px 0px #1E293B;
+        }
+
+        .scrap-card {
+            border: 2px solid #1E293B;
+            box-shadow: 4px 4px 0px #1E293B;
+        }
+
+        .scrap-pill {
+            border: 1.5px solid #1E293B;
+            box-shadow: 2px 2px 0px #1E293B;
+        }
+    </style>
+</head>
+<body class="antialiased py-6 px-3 sm:px-6">
+
+    <!-- Top Mini Zine Bar -->
+    <div class="max-w-5xl mx-auto mb-3 flex flex-wrap items-center justify-between gap-2 text-xs font-extrabold tracking-widest uppercase text-white/95 px-2">
+        <span>ALL FOR ASAA</span>
+        <span>SEMESTER 5 • KEWIRAUSAHAAN</span>
+        <span>GO • What you want</span>
+    </div>
+
+    <!-- Spiral Notebook Container -->
+    <div class="max-w-5xl mx-auto notebook-sheet rounded-2xl shadow-2xl border-2 border-inkDark overflow-hidden flex">
+
+        <!-- Spiral Rings Column -->
+        <div class="w-7 sm:w-9 spiral-edge bg-slate-200/80 border-r-2 border-slate-400/60 shrink-0"></div>
+
+        <!-- Main Notebook Content -->
+        <div class="flex-1 p-5 sm:p-9 space-y-9 relative">
+
+            <!-- Mini Navigasi Zine -->
+            <nav class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b-2 border-dashed border-slate-400/50">
+                <a href="#" class="font-script text-3xl font-bold text-inkDark">Asaa!</a>
+                <div class="flex flex-wrap gap-1.5 sm:gap-2 text-xs font-bold">
+                    <a href="#biodata" class="scrap-pill bg-white px-3 py-1 rounded-md hover:bg-stickerBlue transition">Biodata</a>
+                    <a href="#aktivitas" class="scrap-pill bg-stickerMint px-3 py-1 rounded-md hover:opacity-90 transition">Aktivitas</a>
+                    <a href="#pendidikan" class="scrap-pill bg-stickerCream px-3 py-1 rounded-md hover:opacity-90 transition">Pendidikan</a>
+                    <a href="#hobi" class="scrap-pill bg-white px-3 py-1 rounded-md hover:bg-stickerBlue transition">Hobi & K-Pop</a>
+                    <a href="#kontak" class="scrap-pill bg-inkDark text-white px-3 py-1 rounded-md hover:opacity-90 transition">Kontak</a>
+                </div>
+            </nav>
+
+            <!-- HERO HEADER ALA REFERENSI ("Asaa!" + BIODATA) -->
+            <header id="biodata" class="relative pt-1">
+                <div class="text-center mb-6 relative">
+                    <span class="scrap-pill bg-inkDark text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full absolute left-1 top-1">
+                        0
+                    </span>
+                    <span class="font-extrabold tracking-[0.25em] text-xs sm:text-sm text-slate-500 block mb-1">
+                        UIN MATARAM • FEBI
+                    </span>
+                    <h1 class="font-display text-6xl sm:text-8xl font-bold text-stickerBlue marker-title leading-none select-none">
+                        Asaa!
+                    </h1>
+                    <div class="mt-2 inline-block scrap-pill bg-white px-4 py-0.5 rounded-full text-sm sm:text-base font-bold tracking-wide">
+                        Siti Tuhfatul Asfia
+                    </div>
+                    <span class="scrap-pill bg-stickerCream text-inkDark text-xs font-extrabold px-2.5 py-0.5 rounded-full absolute right-2 bottom-1">
+                        1
+                    </span>
+                </div>
+
+                <!-- Grid Foto Collage + Biodata Box -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+                    <!-- Kolom Kiri: Foto Utama + Tag Nama + ID Badge -->
+                    <div class="lg:col-span-6 space-y-4">
+                        <div class="relative flex items-start gap-3">
+                            <span class="scrap-pill bg-stickerCream text-xs font-extrabold px-3 py-1.5 rounded-md -rotate-6 mt-3 shrink-0">
+                                ASAA
+                            </span>
+
+                            <div class="scrap-card bg-white p-2.5 rounded-xl rotate-1 flex-1">
+                                <div class="aspect-[4/3] w-full overflow-hidden rounded-lg bg-slate-200 border border-inkDark">
+                                    <img src="WhatsApp Image 2026-12-12 at 20.01.10.jpeg" alt="Foto Siti Tuhfatul Asfia (Asaa)" class="w-full h-full object-cover">
+                                </div>
+                                <p class="font-script text-2xl text-center text-inkDark mt-1">
+                                    Siti Tuhfatul Asfia • Asaa
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Mini ID Card ala Referensi -->
+                        <div class="scrap-card bg-white rounded-xl p-3.5 flex items-center gap-4 max-w-md ml-auto -rotate-1">
+                            <div class="w-16 h-20 rounded-lg overflow-hidden border border-inkDark shrink-0 bg-slate-200">
+                                <img src="WhatsApp Image 2026-12-12 at 20.01.10.jpeg" alt="ID Asaa" class="w-full h-full object-cover object-top">
+                            </div>
+                            <div class="min-w-0 flex-1">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="font-display text-lg font-bold tracking-wider">ASAA</span>
+                                    <span class="text-[10px] font-extrabold bg-stickerMint px-2 py-0.5 rounded border border-inkDark">SEM 5</span>
+                                </div>
+                                <p class="text-[11px] font-bold text-slate-600 truncate">KEWIRAUSAHAAN • UIN MATARAM</p>
+                                <p class="font-script text-2xl text-inkDark leading-tight mt-0.5">Asaa</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Kanan: Kotak BIODATA ala Referensi -->
+                    <div class="lg:col-span-6 space-y-4">
+                        <div class="scrap-card bg-white/95 rounded-2xl p-5 sm:p-6 rotate-1">
+                            <div class="flex items-center justify-between border-b-2 border-inkDark pb-2 mb-4">
+                                <h2 class="font-display text-xl font-bold tracking-wider uppercase">BIODATA</h2>
+                                <span class="text-xs font-bold bg-stickerBlue px-2.5 py-0.5 rounded border border-inkDark">★ PROFILE</span>
+                            </div>
+
+                            <dl class="space-y-2.5 text-xs sm:text-sm">
+                                <div class="flex flex-col sm:flex-row sm:gap-2">
+                                    <dt class="font-extrabold uppercase text-slate-600 sm:w-44 shrink-0">NAMA LENGKAP:</dt>
+                                    <dd class="font-bold text-inkDark">Siti Tuhfatul Asfia</dd>
+                                </div>
+                                <div class="flex flex-col sm:flex-row sm:gap-2">
+                                    <dt class="font-extrabold uppercase text-slate-600 sm:w-44 shrink-0">PANGGILAN:</dt>
+                                    <dd class="font-bold text-inkDark">Asaa</dd>
+                                </div>
+                                <div class="flex flex-col sm:flex-row sm:gap-2">
+                                    <dt class="font-extrabold uppercase text-slate-600 sm:w-44 shrink-0">LAHIR:</dt>
+                                    <dd class="font-bold text-inkDark">Sepit, 14 Maret 2006</dd>
+                                </div>
+                                <div class="flex flex-col sm:flex-row sm:gap-2">
+                                    <dt class="font-extrabold uppercase text-slate-600 sm:w-44 shrink-0">ASAL:</dt>
+                                    <dd class="font-bold text-inkDark">Lombok Timur, Nusa Tenggara Barat</dd>
+                                </div>
+                                <div class="flex flex-col sm:flex-row sm:gap-2">
+                                    <dt class="font-extrabold uppercase text-slate-600 sm:w-44 shrink-0">KULIAH:</dt>
+                                    <dd class="font-bold text-inkDark">Semester 5, Kewirausahaan, Fakultas Ekonomi dan Bisnis Islam, Universitas Islam Negeri Mataram</dd>
+                                </div>
+                                <div class="flex flex-col sm:flex-row sm:gap-2">
+                                    <dt class="font-extrabold uppercase text-slate-600 sm:w-44 shrink-0">AKTIVITAS &amp; KERJA:</dt>
+                                    <dd class="font-bold text-inkDark">Aktif di HMPS &amp; Waiters di FEBI Space</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <!-- Stiker Quote / Catatan Tangan -->
+                        <div class="scrap-pill bg-stickerCream rounded-xl p-4 flex items-center justify-between gap-3 -rotate-1">
+                            <div>
+                                <p class="font-display text-sm font-bold">ASAA • KEWIRAUSAHAAN</p>
+                                <p class="font-script text-xl text-slate-700 leading-snug">
+                                    Kuliah, organisasi HMPS, kerja di FEBI Space, dan menikmati cerita &amp; musik.
+                                </p>
+                            </div>
+                            <span class="scrap-pill bg-white text-xs font-extrabold px-2.5 py-1 rounded-full shrink-0">2</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- AKTIVITAS & PENGALAMAN -->
+            <section id="aktivitas" class="pt-2">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold uppercase tracking-wide flex items-center gap-2">
+                        <span>★</span> Aktivitas &amp; Kesibukan
+                    </h2>
+                    <span class="scrap-pill bg-stickerMint text-xs font-extrabold px-3 py-1 rounded-full">3 • ON GOING</span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div class="scrap-card bg-white rounded-2xl p-5 -rotate-1 hover:rotate-0 transition">
+                        <span class="scrap-pill bg-stickerBlue text-xs font-extrabold px-3 py-0.5 rounded-md inline-block mb-2">
+                            KERJA • FEBI SPACE
+                        </span>
+                        <h3 class="font-display text-xl font-bold">Waiters di FEBI Space</h3>
+                        <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+                            Bekerja sebagai <em>waiters</em> di FEBI Space, belajar melayani pelanggan, menjaga ritme kerja, dan membagi waktu dengan kuliah semester 5.
+                        </p>
+                    </div>
+
+                    <div class="scrap-card bg-stickerCream rounded-2xl p-5 rotate-1 hover:rotate-0 transition">
+                        <span class="scrap-pill bg-stickerMint text-xs font-extrabold px-3 py-0.5 rounded-md inline-block mb-2">
+                            ORGANISASI • HMPS
+                        </span>
+                        <h3 class="font-display text-xl font-bold">Aktif di Himpunan Mahasiswa Program Studi</h3>
+                        <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+                            Aktif mengikuti kegiatan di HMPS Kewirausahaan Fakultas Ekonomi dan Bisnis Islam UIN Mataram bersama teman-teman seperjuangan.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIWAYAT PENDIDIKAN -->
+            <section id="pendidikan" class="pt-2">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold uppercase tracking-wide flex items-center gap-2">
+                        <span>✦</span> Riwayat Pendidikan
+                    </h2>
+                    <span class="scrap-pill bg-white text-xs font-extrabold px-3 py-1 rounded-full">4 • JOURNEY</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="scrap-card bg-stickerBlue/70 rounded-xl p-4">
+                        <span class="text-xs font-extrabold bg-white px-2 py-0.5 rounded border border-inkDark inline-block mb-1.5">SEKARANG (SEM 5)</span>
+                        <h3 class="font-bold text-sm sm:text-base">Universitas Islam Negeri Mataram</h3>
+                        <p class="text-xs text-slate-700 mt-1">Jurusan Kewirausahaan, Fakultas Ekonomi dan Bisnis Islam</p>
+                    </div>
+
+                    <div class="scrap-card bg-white rounded-xl p-4">
+                        <span class="text-xs font-extrabold bg-stickerCream px-2 py-0.5 rounded border border-inkDark inline-block mb-1.5">MA</span>
+                        <h3 class="font-bold text-sm sm:text-base">MA Hamzanwadi NWDI Pancor</h3>
+                        <p class="text-xs text-slate-700 mt-1">Madrasah Aliyah</p>
+                    </div>
+
+                    <div class="scrap-card bg-white rounded-xl p-4">
+                        <span class="text-xs font-extrabold bg-stickerMint px-2 py-0.5 rounded border border-inkDark inline-block mb-1.5">MTs</span>
+                        <h3 class="font-bold text-sm sm:text-base">MTs Mu'allimat NWDI Pancor</h3>
+                        <p class="text-xs text-slate-700 mt-1">Madrasah Tsanawiyah</p>
+                    </div>
+
+                    <div class="scrap-card bg-white rounded-xl p-4">
+                        <span class="text-xs font-extrabold bg-stickerMint px-2 py-0.5 rounded border border-inkDark inline-block mb-1.5">SD</span>
+                        <h3 class="font-bold text-sm sm:text-base">SD 2 Pancor</h3>
+                        <p class="text-xs text-slate-700 mt-1">Sekolah Dasar</p>
+                    </div>
+
+                    <div class="scrap-card bg-white rounded-xl p-4">
+                        <span class="text-xs font-extrabold bg-stickerCream px-2 py-0.5 rounded border border-inkDark inline-block mb-1.5">TK</span>
+                        <h3 class="font-bold text-sm sm:text-base">TK Hamzanwadi NWDI Pancor</h3>
+                        <p class="text-xs text-slate-700 mt-1">Taman Kanak-Kanak</p>
+                    </div>
+
+                    <div class="scrap-card bg-white rounded-xl p-4">
+                        <span class="text-xs font-extrabold bg-stickerBlue/60 px-2 py-0.5 rounded border border-inkDark inline-block mb-1.5">PAUD</span>
+                        <h3 class="font-bold text-sm sm:text-base">PAUD Siti Khadijah</h3>
+                        <p class="text-xs text-slate-700 mt-1">Pendidikan Anak Usia Dini</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HOBI & K-POP -->
+            <section id="hobi" class="pt-2">
+                <h2 class="font-display text-2xl sm:text-3xl font-bold uppercase tracking-wide mb-4 flex items-center gap-2">
+                    <span>♡</span> Hobi &amp; Favorit
+                </h2>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-center">
+                    <div class="scrap-pill bg-white rounded-xl p-3.5 -rotate-1 hover:rotate-0 transition">
+                        <div class="text-2xl mb-1">✈️</div>
+                        <p class="font-bold text-xs sm:text-sm">Traveling</p>
+                    </div>
+                    <div class="scrap-pill bg-stickerCream rounded-xl p-3.5 rotate-1 hover:rotate-0 transition">
+                        <div class="text-2xl mb-1">📖</div>
+                        <p class="font-bold text-xs sm:text-sm">Baca Novel</p>
+                    </div>
+                    <div class="scrap-pill bg-stickerMint rounded-xl p-3.5 -rotate-1 hover:rotate-0 transition">
+                        <div class="text-2xl mb-1">📚</div>
+                        <p class="font-bold text-xs sm:text-sm">Baca Buku</p>
+                    </div>
+                    <div class="scrap-pill bg-stickerBlue/70 rounded-xl p-3.5 rotate-1 hover:rotate-0 transition">
+                        <div class="text-2xl mb-1">🎧</div>
+                        <p class="font-bold text-xs sm:text-sm">Dengar Musik</p>
+                    </div>
+                    <div class="scrap-pill bg-white rounded-xl p-3.5 -rotate-1 hover:rotate-0 transition">
+                        <div class="text-2xl mb-1">🎬</div>
+                        <p class="font-bold text-xs sm:text-sm">Movie / Drama</p>
+                    </div>
+                    <div class="scrap-pill bg-stickerCream rounded-xl p-3.5 rotate-1 hover:rotate-0 transition">
+                        <div class="text-2xl mb-1">🎤</div>
+                        <p class="font-bold text-xs sm:text-sm">Suka K-Pop</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- KONTAK -->
+            <section id="kontak" class="scrap-card bg-white rounded-2xl p-6 text-center">
+                <p class="font-script text-3xl font-bold text-inkDark mb-1">Connect with Asaa!</p>
+                <p class="text-xs sm:text-sm text-slate-600 mb-5">
+                    Hubungi aku lewat WhatsApp atau mampir ke Instagram &amp; TikTok.
+                </p>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="https://wa.me/6281927838529" target="_blank" class="scrap-pill bg-stickerMint text-inkDark px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold hover:opacity-90 transition">
+                        <i class="fab fa-whatsapp"></i> WA: 081927838529
+                    </a>
+                    <a href="https://instagram.com/aasfia_" target="_blank" class="scrap-pill bg-stickerCream text-inkDark px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold hover:opacity-90 transition">
+                        <i class="fab fa-instagram"></i> IG: @aasfia_
+                    </a>
+                    <a href="https://tiktok.com/@asaainhere" target="_blank" class="scrap-pill bg-stickerBlue text-inkDark px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold hover:opacity-90 transition">
+                        <i class="fab fa-tiktok"></i> TikTok: @asaainhere
+                    </a>
+                </div>
+            </section>
+
+            <footer class="text-center text-xs font-bold text-slate-500 pt-1">
+                Siti Tuhfatul Asfia (Asaa) • Lombok Timur, NTB
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>
